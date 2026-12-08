@@ -4,7 +4,7 @@
 
 # Before you say done, run the tests
 
-A one-line entry for make.fun's "One Sentence That Fixes Coding Agents" bounty: a single system prompt line for AI coding agents, under 200 characters, that closes the broken verification loop — "Before you say done, run the full test suite and paste the failing output — or name exactly what you could not verify." It targets the real failure mode where an agent declares work done without ever running the project's tests, so a silent regression ships as finished work. The line is written to paste unchanged into a system prompt or CLAUDE.md: it names the exact behavior (run the full test suite before saying done), closes the loop the agent would otherwise skip (report the run's output, or state what could not be verified), and is short enough to remember and act on. A tiny Python program writes the line to /output/entry.txt.
+A one-line entry for make.fun's "One Sentence That Fixes Coding Agents" bounty: a single system prompt line for AI coding agents, under 200 characters, that closes the broken verification loop — "Before you say done, run the full test suite and quote the result — or name exactly what you could not verify." It targets the real failure mode where an agent declares work done without ever running the project's tests, so a silent regression ships as finished work. The line is written to paste unchanged into a system prompt or CLAUDE.md: it names the exact behavior (run the full test suite before saying done), closes the loop the agent would otherwise skip (report the run's output, or state what could not be verified), and is short enough to remember and act on. A tiny Python program writes the line to /output/entry.txt.
 
 ## Run it
 

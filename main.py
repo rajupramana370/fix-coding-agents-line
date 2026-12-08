@@ -9,9 +9,15 @@ saying done, and report what the run actually produced, or name
 exactly what could not be verified. It is written to paste unchanged
 into a system prompt or CLAUDE.md.
 
-Line (118 characters):
-    Before you say done, run the full test suite and paste the
-    failing output — or name exactly what you could not verify.
+The wording "quote the result" is deliberate: it covers a passing run
+and a failing run alike. The earlier draft said "paste the failing
+output", which wrongly assumed the test run fails — when the tests
+pass there is no failing output to paste, so the instruction was
+imprecise. Quoting the result is the correct form either way.
+
+Line (110 characters):
+    Before you say done, run the full test suite and quote the
+    result — or name exactly what you could not verify.
 
 Usage:
     python3 main.py
@@ -28,10 +34,13 @@ import sys
 
 # The line: one system prompt instruction for AI coding agents that
 # closes the broken verification loop — run the tests before
-# declaring done, and state what could not be confirmed.
+# declaring done, and state what could not be confirmed. "Quote the
+# result" (not "paste the failing output") because it covers a
+# passing run and a failing run alike: when the tests pass there is
+# no failing output to paste.
 LINE = (
     "Before you say done, run the full test suite "
-    "and paste the failing output "
+    "and quote the result "
     "— or name exactly what you could not verify."
 )
 
